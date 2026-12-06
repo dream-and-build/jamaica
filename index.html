@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jamaica — places people love · Worldview Daily</title>
+<meta name="description" content="A growing guide to Jamaica's local restaurants, guest houses, salons, garages and shops — island by town.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🇯🇲</text></svg>">
+<style>
+
+:root{--ink:#14211b;--muted:#5b6b63;--bg:#faf7f0;--card:#fff;--line:#e7e1d4;--green:#0f3d2e;--gold:#f2b632}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:700;line-height:1.15;margin:0}
+
+header.hero{background:var(--green);color:#fff;padding:56px 0 40px;position:relative;overflow:hidden}
+header.hero:after{content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,#f2b63255,transparent 70%)}
+.brand{font-size:13px;letter-spacing:.14em;text-transform:uppercase;opacity:.75}
+.brand a{text-decoration:none}
+header h1{font-size:clamp(34px,6vw,58px);margin:14px 0 10px}
+header h1 em{color:var(--gold);font-style:normal}
+header p{max-width:620px;font-size:18px;opacity:.9;margin:0}
+.stats{display:flex;gap:28px;margin-top:26px;font-size:14px;opacity:.85}
+.stats b{display:block;font:700 26px Georgia,serif;color:var(--gold)}
+.bar{position:sticky;top:0;z-index:5;background:#faf7f0ee;backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:14px 0}
+.bar .wrap{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+input,select{font:inherit;padding:10px 14px;border:1px solid var(--line);border-radius:10px;background:#fff;min-width:0}
+input{flex:1 1 240px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 6px}
+.chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 14px;font-size:14px;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--green);color:#fff;border-color:var(--green)}
+#count{color:var(--muted);font-size:14px;margin:10px 0 14px}
+#list{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px;padding-bottom:40px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 16px 14px;display:flex;flex-direction:column;gap:6px;border-top:4px solid var(--c)}
+.card h3{font-size:18px}
+.meta{color:var(--muted);font-size:14px}
+.card .links{margin-top:auto;display:flex;gap:12px;font-size:14px;padding-top:8px}
+.card .links a{text-decoration:none;color:var(--green);font-weight:600}
+.badge{align-self:flex-start;font-size:11px;letter-spacing:.06em;text-transform:uppercase;background:#f2b63233;color:#7a5a00;padding:2px 8px;border-radius:6px}
+#more{display:block;margin:0 auto 50px;padding:12px 22px;border-radius:10px;border:1px solid var(--green);background:#fff;color:var(--green);font:inherit;font-weight:600;cursor:pointer}
+section.owners{background:#fff;border-top:1px solid var(--line);padding:50px 0}
+section.owners .wrap{display:grid;grid-template-columns:1.2fr 1fr;gap:40px}
+section.owners h2{font-size:30px;margin-bottom:12px}
+section.owners ol{margin:0;padding-left:20px}
+section.owners li{margin:6px 0}
+footer{padding:26px 0 40px;color:var(--muted);font-size:13px}
+@media(max-width:720px){section.owners .wrap{grid-template-columns:1fr}.stats{gap:18px}}
+</style></head><body>
+<header class="hero"><div class="wrap">
+  <div class="brand"><a href="https://worldviewdaily.net">Worldview Daily</a> · Jamaica</div>
+  <h1>Places Jamaica <em>loves</em></h1>
+  <p>Local restaurants, guest houses, salons, garages and shops across the island — the places people go back to, gathered in one guide.</p>
+  <div class="stats"><div><b>3,644</b>places</div><div><b>63</b>towns</div><div><b>4</b>new websites</div></div>
+</div></header>
+<div class="bar"><div class="wrap">
+  <input id="q" type="search" placeholder="Search a name, town or kind of place…" aria-label="Search">
+  <select id="town" aria-label="Town"><option value="">All towns</option></select>
+</div></div>
+<main class="wrap">
+  <div class="chips" id="chips"></div>
+  <div id="count"></div>
+  <div id="list"></div>
+  <button id="more" hidden>Show more</button>
+</main>
+<section class="owners" id="owners"><div class="wrap">
+  <div>
+    <h2>Own one of these places?</h2>
+    <p>Many of Jamaica's best-loved spots still have no website — only a map pin. We build one for them first, so the owner can see it before deciding anything.</p>
+    <ol>
+      <li>We prepare a website for your business and show it to you.</li>
+      <li>You tell us what to change: photos, menu, prices, hours.</li>
+      <li>If you like it, it becomes yours — on its own address, with a link on your Google Maps listing.</li>
+    </ol>
+  </div>
+  <div><h3 style="font-size:20px;margin-bottom:8px">Get in touch</h3><p class="meta">If we already sent you a demo, just reply to that message — we answer the same day.</p></div>
+</div></section>
+<footer class="wrap">A project of <a href="https://worldviewdaily.net">Worldview Daily</a>. Place data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, ODbL. Listing here does not mean a business endorses this guide.</footer>
+<script>
+const GROUPS={"eat": {"label": "Eat & drink", "icon": "🍽", "color": "#c2410c"}, "stay": {"label": "Stay", "icon": "🏝", "color": "#0e7490"}, "beauty": {"label": "Beauty & care", "icon": "✂", "color": "#be185d"}, "auto": {"label": "Cars & repair", "icon": "🔧", "color": "#475569"}, "health": {"label": "Health", "icon": "✚", "color": "#15803d"}, "active": {"label": "Tours & fitness", "icon": "⛵", "color": "#7c3aed"}, "shop": {"label": "Shops", "icon": "🛍", "color": "#a16207"}};
+let all=[],shown=0,group="",PAGE=60;
+const $=s=>document.querySelector(s);
+const norm=s=>(s||"").toLowerCase();
+function card(p){
+  const g=GROUPS[p.g]||GROUPS.shop;
+  const a=document.createElement("article");a.className="card";a.style.setProperty("--c",g.color);
+  a.innerHTML=(p.demo?'<span class="badge">New website</span>':'')+
+    `<h3></h3><div class="meta"></div><div class="links"></div>`;
+  a.querySelector("h3").textContent=p.n;
+  a.querySelector(".meta").textContent=g.icon+" "+p.k+(p.t?" · "+p.t:"");
+  const L=a.querySelector(".links");
+  if(p.demo){const x=document.createElement("a");x.href="demo/"+p.s+"/";x.textContent="Website →";L.append(x)}
+  const m=document.createElement("a");m.href="https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(p.n+" "+(p.t||"")+" Jamaica");m.target="_blank";m.rel="noopener";m.textContent="Map";L.append(m);
+  if(p.ph){const c=document.createElement("a");c.href="tel:"+p.ph;c.textContent="Call";L.append(c)}
+  return a;
+}
+function filtered(){
+  const q=norm($("#q").value),t=$("#town").value;
+  return all.filter(p=>(!group||p.g===group)&&(!t||p.t===t)&&(!q||norm(p.n+" "+p.k+" "+p.t).includes(q)));
+}
+function render(reset){
+  const f=filtered();
+  if(reset){$("#list").innerHTML="";shown=0}
+  f.slice(shown,shown+PAGE).forEach(p=>$("#list").append(card(p)));
+  shown=Math.min(shown+PAGE,f.length);
+  $("#count").textContent=f.length.toLocaleString("en")+" places";
+  $("#more").hidden=shown>=f.length;
+}
+fetch("places.json").then(r=>r.json()).then(d=>{
+  all=d;
+  const towns=[...new Set(d.map(p=>p.t).filter(Boolean))].sort();
+  towns.forEach(t=>{const o=document.createElement("option");o.value=o.textContent=t;$("#town").append(o)});
+  const mk=(k,label)=>{const b=document.createElement("button");b.className="chip";b.textContent=label;b.setAttribute("aria-pressed",k===group);
+    b.onclick=()=>{group=k;document.querySelectorAll(".chip").forEach(c=>c.setAttribute("aria-pressed",c===b));render(true)};return b};
+  $("#chips").append(mk("","All"));
+  Object.entries(GROUPS).forEach(([k,g])=>$("#chips").append(mk(k,g.icon+" "+g.label)));
+  render(true);
+});
+$("#q").oninput=()=>render(true);$("#town").onchange=()=>render(true);$("#more").onclick=()=>render(false);
+</script>
+</body></html>
