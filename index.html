@@ -36,6 +36,7 @@ input{flex:1 1 240px}
 .meta{color:var(--muted);font-size:14px}
 .card .links{margin-top:auto;display:flex;gap:12px;font-size:14px;padding-top:8px}
 .card .links a{text-decoration:none;color:var(--green);font-weight:600}
+.card .pic{height:160px;margin:-16px -16px 8px;border-radius:10px 10px 0 0;background:center/cover no-repeat}
 .badge{align-self:flex-start;font-size:11px;letter-spacing:.06em;text-transform:uppercase;background:#f2b63233;color:#7a5a00;padding:2px 8px;border-radius:6px}
 #more{display:block;margin:0 auto 50px;padding:12px 22px;border-radius:10px;border:1px solid var(--green);background:#fff;color:var(--green);font:inherit;font-weight:600;cursor:pointer}
 section.owners{background:#fff;border-top:1px solid var(--line);padding:50px 0}
@@ -87,7 +88,7 @@ const norm=s=>(s||"").toLowerCase();
 function card(p){
   const g=GROUPS[p.g]||GROUPS.shop;
   const a=document.createElement("article");a.className="card";a.style.setProperty("--c",g.color);
-  a.innerHTML=(p.demo?'<span class="badge">New website</span>':'')+
+  a.innerHTML=(p.img?'<div class="pic" style="background-image:url(img/'+p.img+')"></div>':'')+(p.demo?'<span class="badge">New website</span>':'')+
     `<h3></h3><div class="meta"></div><div class="links"></div>`;
   a.querySelector("h3").textContent=p.n;
   a.querySelector(".meta").textContent=g.icon+" "+p.k+(p.t?" · "+p.t:"");
