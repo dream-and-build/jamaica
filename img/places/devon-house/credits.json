@@ -1,0 +1,35 @@
+[
+ {
+  "title": "File:Devonhouse.jpg",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Devonhouse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "width": 1024,
+  "page": "https://commons.wikimedia.org/wiki/File:Devonhouse.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "author": "Unknown",
+  "free": true,
+  "file": "01.jpg"
+ },
+ {
+  "title": "File:Devon House in Kingson 2000.jpg",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Devon_House_in_Kingson_2000.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "width": 1529,
+  "page": "https://commons.wikimedia.org/wiki/File:Devon_House_in_Kingson_2000.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "author": "David Amsler",
+  "free": true,
+  "file": "02.jpg"
+ },
+ {
+  "title": "File:George Stiebel.jpg",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/a1/George_Stiebel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "width": 817,
+  "page": "https://commons.wikimedia.org/wiki/File:George_Stiebel.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "CoCoLumps",
+  "free": true,
+  "file": "03.jpg"
+ }
+]

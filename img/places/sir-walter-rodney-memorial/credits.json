@@ -1,0 +1,35 @@
+[
+ {
+  "title": "File:Rodney monument.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Rodney_monument.jpg/1920px-Rodney_monument.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "width": 2304,
+  "page": "https://commons.wikimedia.org/wiki/File:Rodney_monument.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "author": "Anatoly Terentiev",
+  "free": true,
+  "file": "01.jpg"
+ },
+ {
+  "title": "File:The Rodney Memorial, Spanish Town, Jamaica 1914 0267.jpg",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/e1/The_Rodney_Memorial%2C_Spanish_Town%2C_Jamaica_1914_0267.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "width": 860,
+  "page": "https://commons.wikimedia.org/wiki/File:The_Rodney_Memorial,_Spanish_Town,_Jamaica_1914_0267.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "author": "Aspinall, Algernon E.",
+  "free": true,
+  "file": "02.jpg"
+ },
+ {
+  "title": "File:Admiral_of_the_White_by_Thomas_Gainsborough.jpg",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Admiral_of_the_White_by_Thomas_Gainsborough.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "width": 891,
+  "page": "https://commons.wikimedia.org/wiki/File:Admiral_of_the_White_by_Thomas_Gainsborough.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "author": "Thomas Gainsborough",
+  "free": true,
+  "file": "03.jpg"
+ }
+]

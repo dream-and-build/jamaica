@@ -1,2 +1,3 @@
 User-agent: *
 Disallow: /demo/
+Sitemap: https://jamaica.worldviewdaily.net/sitemap.xml
