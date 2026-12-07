@@ -35,7 +35,7 @@ function placePopup(p) {
   let links = p.demo ? `<a href="${ROOT}demo/${p.s}/">${t('website')}</a>` : '';
   links += `<a href="${gmaps(p.n, p.t)}" target="_blank" rel="noopener">${t('map')}</a>`;
   if (p.ph) links += `<a href="tel:${p.ph}">${t('call')}</a>`;
-  return `<div class="pop">${p.img ? `<img src="${ROOT}img/${p.img}" alt="">` : ''}<b>${esc(p.n)}</b><span class="m">${esc(p.k)}${p.t ? ' · ' + esc(p.t) : ''}</span><br>${links}</div>`;
+  return `<div class="pop">${p.img ? `<img src="${ROOT}img/t/${p.img}" alt="">` : ''}<b>${esc(p.n)}</b><span class="m">${esc(p.k)}${p.t ? ' · ' + esc(p.t) : ''}</span><br>${links}</div>`;
 }
 
 /* ---------- главная ---------- */
@@ -113,7 +113,7 @@ function catalog(all) {
   const card = p => {
     const [c, icon] = GROUPS[p.g] || GROUPS.shop;
     const a = document.createElement('article'); a.className = 'card'; a.style.setProperty('--c', c);
-    a.innerHTML = (p.img ? `<div class="pic" style="background-image:url(${ROOT}img/${p.img})"></div>` : '') + (p.demo ? `<span class="badge">${t('new_site')}</span>` : '') + '<h3></h3><div class="m"></div><div class="links"></div>';
+    a.innerHTML = (p.img ? `<div class="pic" style="background-image:url(${ROOT}img/t/${p.img})"></div>` : '') + (p.demo ? `<span class="badge">${t('new_site')}</span>` : '') + '<h3></h3><div class="m"></div><div class="links"></div>';
     $('h3', a).textContent = p.n;
     $('.m', a).textContent = icon + ' ' + p.k + (p.t ? ' · ' + p.t : '');
     const L2 = $('.links', a);
