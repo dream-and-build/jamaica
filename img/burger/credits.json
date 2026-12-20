@@ -1,0 +1,62 @@
+[
+ {
+  "n": 5,
+  "title": "Cheeseburger and fries 2",
+  "creator": "Kurtkaiser",
+  "license": "cc0",
+  "license_version": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Cheeseburger_and_fries_2.jpg",
+  "q": "cheeseburger",
+  "file": "01.jpg"
+ },
+ {
+  "n": 3,
+  "title": "Cheeseburger 2",
+  "creator": "Kurtkaiser",
+  "license": "cc0",
+  "license_version": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Cheeseburger_2.jpg",
+  "q": "cheeseburger",
+  "file": "02.jpg"
+ },
+ {
+  "n": 14,
+  "title": "Hamburger with blue cheese, guacamole, and other toppings, plus French fries - Massachusetts",
+  "creator": "Daderot",
+  "license": "cc0",
+  "license_version": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Hamburger_with_blue_cheese,_guacamole,_and_other_toppings,_plus_French_fries_-_Massachusetts.jpg",
+  "q": "hamburger french fries",
+  "file": "03.jpg"
+ },
+ {
+  "n": 18,
+  "title": "Homemade hamburgers and french fries from Argentina",
+  "creator": "Horacio Cambeiro",
+  "license": "by",
+  "license_version": "4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Homemade_hamburgers_and_french_fries_from_Argentina.jpg",
+  "q": "hamburger french fries",
+  "file": "04.jpg"
+ },
+ {
+  "n": 21,
+  "title": "Cheesy Loaded Fries Platter",
+  "creator": "Sannidhishetty",
+  "license": "by-sa",
+  "license_version": "4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Cheesy_Loaded_Fries_Platter.jpg",
+  "q": "loaded fries",
+  "file": "05.jpg"
+ },
+ {
+  "n": 17,
+  "title": "Homemade hamburger with french fries in Argentina",
+  "creator": "Horacio Cambeiro",
+  "license": "by-sa",
+  "license_version": "3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Homemade_hamburger_with_french_fries_in_Argentina.jpg",
+  "q": "hamburger french fries",
+  "file": "06.jpg"
+ }
+]
